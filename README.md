@@ -4,7 +4,7 @@ A machine learning project that estimates heart disease risk from clinical measu
 
 > **Educational demo. Not a diagnostic tool and not medical advice.**
 
-![App screenshot](docs/app.png)
+![App screenshot](docs/app.jpeg)
 
 ## Why this project
 
@@ -79,7 +79,7 @@ Because `ca`, `thal` and `slope` are mostly missing elsewhere, this test uses 10
 
 ![SHAP summary](docs/shap_summary.png)
 
-- Strongest drivers: number of major vessels with blockage (`ca`), thallium stress test result (`thal`), ST depression (`oldpeak`), and maximum heart rate (`thalach`). Directions match clinical expectations.
+- Strongest drivers: number of major vessels visualised using fluoroscopy (`ca`), thallium stress test result (`thal`), ST depression (`oldpeak`), and maximum heart rate (`thalach`). Directions match clinical expectations.
 - Age and cholesterol have small effects within normal ranges. Very extreme values still push the score up, because logistic regression keeps adding risk as a value grows.
 - "Asymptomatic" chest pain (`cp = 4`) pushes strongly toward disease. This is a quirk of the data, not a medical rule: these patients were referred for angiography, so people without symptoms who ended up in the study were often sick.
 
@@ -95,8 +95,8 @@ Because `ca`, `thal` and `slope` are mostly missing elsewhere, this test uses 10
 ## Run it locally
 
 ```bash
-git clone https://github.com/<your-username>/heart-disease-risk-screening.git
-cd heart-disease-risk-screening
+git clone https://github.com/Faadhil2024/Heart-Disease-Risk-Screening.git
+cd Heart-Disease-Risk-Screening
 python -m venv venv
 venv\Scripts\activate        # Windows (Mac/Linux: source venv/bin/activate)
 pip install -r requirements.txt
